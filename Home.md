@@ -1,4 +1,4 @@
-Welcome to the youtube-hours wiki!Welcome to the youtube-hours wiki!
+Welcome to the youtube-hours wiki!
 
 A repository for the hours watched for youtube web-app.
 
